@@ -1,4 +1,5 @@
 # movie_recommendation_system
+![Project Status](https://img.shields.io/badge/Status-In_Progress-orange)
 
 ## 📌 Project Overview
 
